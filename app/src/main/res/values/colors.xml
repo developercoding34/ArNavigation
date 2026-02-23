@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <!-- AR Navigation colors -->
+    <color name="ar_arrow_blue">#00C8FF</color>
+    <color name="ar_arrow_blue_alpha">#DCC8FF</color>
+    <color name="ar_overlay_bg">#88000000</color>
+    <color name="ar_text_white">#FFFFFFFF</color>
+    <color name="ar_warning_yellow">#FFFFFF00</color>
+    <color name="ar_arrived_green">#FF00FF64</color>
+    <color name="ar_error_red">#FFFF0000</color>
+</resources>

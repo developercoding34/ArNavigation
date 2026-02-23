@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AR Navigation</string>
+
+    <!-- Permissions -->
+    <string name="permission_rationale_camera">Camera permission is required to show the AR navigation overlay.</string>
+    <string name="permission_rationale_location">Location permission is required to calculate navigation direction.</string>
+    <string name="permission_denied_message">Permissions denied. Camera and location are required for AR navigation.</string>
+    <string name="permission_settings_prompt">Please enable permissions in Settings to use AR Navigation.</string>
+
+    <!-- ARCore -->
+    <string name="arcore_not_supported">This device does not support ARCore. AR features may be limited.</string>
+    <string name="arcore_not_installed">ARCore is not installed. Please install it from the Play Store.</string>
+
+    <!-- Camera -->
+    <string name="camera_error">Failed to start camera. Please restart the app.</string>
+
+    <!-- Navigation UI -->
+    <string name="set_target">Set Destination</string>
+    <string name="enter_target_coordinates">Enter Destination Coordinates</string>
+    <string name="latitude_hint">Latitude (-90 to 90)</string>
+    <string name="longitude_hint">Longitude (-180 to 180)</string>
+    <string name="navigate">Navigate</string>
+    <string name="cancel">Cancel</string>
+    <string name="arrived_message">🎯 Arrived!</string>
+
+    <!-- Validation -->
+    <string name="invalid_latitude">Please enter a valid latitude.</string>
+    <string name="invalid_longitude">Please enter a valid longitude.</string>
+    <string name="latitude_range_error">Latitude must be between -90 and 90.</string>
+    <string name="longitude_range_error">Longitude must be between -180 and 180.</string>
+
+    <!-- Sensor -->
+    <string name="calibration_warning">⚠ Move your phone in a figure-8 to calibrate compass</string>
+
+    <!-- GPS -->
+    <string name="gps_disabled">GPS is disabled. Please enable location services.</string>
+    <string name="waiting_for_gps">Waiting for GPS signal…</string>
+
+    <!-- Place Search -->
+    <string name="search_destination">Hedef Ara</string>
+    <string name="search_place_hint">Yer adı yazın (örn: Sultanahmet)</string>
+    <string name="no_results_found">Sonuç bulunamadı</string>
+    <string name="search_error">Arama başarısız. İnternet bağlantısını kontrol edin.</string>
+</resources>
